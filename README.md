@@ -19,8 +19,8 @@ A Spring Boot microservice that acts as a central API gateway with Redis-backed 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/saiteja31127/spring-boot-assignment.git
+cd spring-boot-assignment
 ```
 
 ### 2. Start PostgreSQL and Redis
@@ -29,7 +29,7 @@ cd <your-repo>
 docker-compose up -d
 ```
 
-- PostgreSQL runs on port `5432`
+- PostgreSQL runs on port `5433`
 - Redis runs on port `6379`
 
 ### 3. Run the application
@@ -228,4 +228,4 @@ Import `postman_collection.json` from the root of the repository to test all end
 ## Author
 
 **Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+GitHub: [@saiteja31127](https://github.com/saiteja31127)
